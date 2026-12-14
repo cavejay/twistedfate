@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:41:43.603Z",
+  "generatedAt": "2026-12-14T18:32:05.635Z",
   "legends": [
     {
       "id": "77b2953a-5214-4421-862d-f33d8bc4590b",
@@ -580,6 +580,26 @@
         "Order"
       ],
       "imageUrl": "https://cdn.piltoverarchive.com/cards/RAD-155.webp"
+    },
+    {
+      "id": "331aabc0-494d-44cf-a0c9-577c85bd1ea6",
+      "name": "Singed, Mad Chemist",
+      "champion": "Singed",
+      "domains": [
+        "Fury",
+        "Mind"
+      ],
+      "imageUrl": "https://cdn.piltoverarchive.com/temporary/1797231185126-7c28kv0ifcg.png"
+    },
+    {
+      "id": "0d3259ad-0695-4fa1-b342-7e913b3f586f",
+      "name": "Lux, Light of Demacia",
+      "champion": "Lux",
+      "domains": [
+        "Order",
+        "Mind"
+      ],
+      "imageUrl": "https://cdn.piltoverarchive.com/temporary/1797231213951-zngyjt4cx9m.png"
     }
   ]
 }
